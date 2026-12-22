@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="MasterPandaa — Muhammad Luthfi Abdillah, AI Agent Systems, Quality Assurance, Data dan Full-Stack Engineering" src="assets/banner-dark.svg" width="100%">
-</picture>
+<img alt="MasterPandaa — Dark Dojo Hero" src="assets/banner-hero.png" width="100%">
 
 <br/>
 
@@ -28,11 +24,7 @@ Butuh rekan kerja untuk mengawal rilis, merancang alur otomasi, atau membangun p
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-id-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stats-id-light.svg">
-  <img alt="Ringkasan aktivitas proyek" src="assets/stats-id-dark.svg" width="100%">
-</picture>
+<img alt="Ringkasan proyek MasterPandaa dan log kontribusi Git beranimasi" src="assets/stats-id.svg" width="100%">
 
 <br/>
 
@@ -120,11 +112,7 @@ Mencari partner teknis untuk membangun produk, mengawal kualitas rilis, atau men
 <br/>
 
 <a href="https://masterpandaa.vercel.app">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cta-id-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/cta-id-light.svg">
-  <img alt="Mulai kolaborasi proyek bersama MasterPandaa" src="assets/cta-id-dark.svg" width="100%">
-</picture>
+<img alt="Kolaborasi dengan MasterPandaa — Proyek, Freelance dan Media Sosial" src="assets/banner-footer-id.png" width="100%">
 </a>
 
 <br/>

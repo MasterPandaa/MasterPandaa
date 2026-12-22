@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="MasterPandaa — Muhammad Luthfi Abdillah, AI Agent Systems, Quality Assurance, Data and Full-Stack Engineering" src="assets/banner-dark.svg" width="100%">
-</picture>
+<img alt="MasterPandaa — Dark Dojo Hero" src="assets/banner-hero.png" width="100%">
 
 <br/>
 
@@ -28,11 +24,7 @@ Need a second pair of hands on a release, an automated workflow, or a web produc
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stats-en-light.svg">
-  <img alt="Builder overview metrics" src="assets/stats-en-dark.svg" width="100%">
-</picture>
+<img alt="MasterPandaa summary metrics and animated Git contribution log" src="assets/stats-en.svg" width="100%">
 
 <br/>
 
@@ -120,11 +112,7 @@ Looking for a technical partner to ship a product, harden a release, or co-build
 <br/>
 
 <a href="https://masterpandaa.vercel.app">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cta-en-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/cta-en-light.svg">
-  <img alt="Start a project collaboration with MasterPandaa" src="assets/cta-en-dark.svg" width="100%">
-</picture>
+<img alt="Collaborate with MasterPandaa — Projects, Freelance and Social Media" src="assets/banner-footer-en.png" width="100%">
 </a>
 
 <br/>
