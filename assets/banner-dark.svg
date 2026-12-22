@@ -1,21 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="MasterPandaa, AI Agent Engineer, QA, Data and Full-Stack Developer">
-<rect x=".5" y=".5" width="899" height="279" rx="18" fill="#0D0D0F" stroke="#26262B"/>
-<g>
-<animate attributeName="opacity" from="0" to="1" dur="1.4s" begin="0s" fill="freeze"/>
-<g transform="translate(739 52)" shape-rendering="crispEdges">
-<path d="M18 18h6v6h-6zM24 18h6v6h-6zM30 18h6v6h-6zM36 18h6v6h-6zM42 18h6v6h-6zM48 18h6v6h-6zM54 18h6v6h-6zM60 18h6v6h-6zM66 18h6v6h-6zM72 18h6v6h-6zM78 18h6v6h-6zM0 24h6v6h-6zM6 24h6v6h-6zM12 24h6v6h-6zM18 24h6v6h-6zM24 24h6v6h-6zM30 24h6v6h-6zM36 24h6v6h-6zM42 24h6v6h-6zM48 24h6v6h-6zM54 24h6v6h-6zM60 24h6v6h-6zM66 24h6v6h-6zM72 24h6v6h-6zM78 24h6v6h-6zM84 24h6v6h-6zM90 24h6v6h-6zM96 24h6v6h-6zM0 30h6v6h-6zM6 30h6v6h-6zM36 30h6v6h-6zM42 30h6v6h-6zM48 30h6v6h-6zM54 30h6v6h-6zM60 30h6v6h-6zM90 30h6v6h-6zM96 30h6v6h-6zM0 36h6v6h-6zM42 36h6v6h-6zM48 36h6v6h-6zM54 36h6v6h-6zM96 36h6v6h-6zM0 42h6v6h-6zM42 42h6v6h-6zM48 42h6v6h-6zM54 42h6v6h-6zM96 42h6v6h-6zM0 48h6v6h-6zM42 48h6v6h-6zM48 48h6v6h-6zM54 48h6v6h-6zM96 48h6v6h-6zM0 54h6v6h-6zM42 54h6v6h-6zM48 54h6v6h-6zM54 54h6v6h-6zM96 54h6v6h-6zM0 60h6v6h-6zM6 60h6v6h-6zM36 60h6v6h-6zM42 60h6v6h-6zM48 60h6v6h-6zM54 60h6v6h-6zM60 60h6v6h-6zM90 60h6v6h-6zM96 60h6v6h-6zM0 66h6v6h-6zM6 66h6v6h-6zM12 66h6v6h-6zM18 66h6v6h-6zM24 66h6v6h-6zM30 66h6v6h-6zM36 66h6v6h-6zM60 66h6v6h-6zM66 66h6v6h-6zM72 66h6v6h-6zM78 66h6v6h-6zM84 66h6v6h-6zM90 66h6v6h-6zM96 66h6v6h-6zM0 72h6v6h-6zM6 72h6v6h-6zM12 72h6v6h-6zM18 72h6v6h-6zM30 72h6v6h-6zM42 72h6v6h-6zM54 72h6v6h-6zM66 72h6v6h-6zM78 72h6v6h-6zM84 72h6v6h-6zM90 72h6v6h-6zM96 72h6v6h-6zM6 78h6v6h-6zM12 78h6v6h-6zM18 78h6v6h-6zM24 78h6v6h-6zM30 78h6v6h-6zM36 78h6v6h-6zM42 78h6v6h-6zM48 78h6v6h-6zM54 78h6v6h-6zM60 78h6v6h-6zM66 78h6v6h-6zM72 78h6v6h-6zM78 78h6v6h-6zM84 78h6v6h-6zM90 78h6v6h-6z" fill="#ECE8E1"/>
-<path d="M12 30h6v6h-6zM18 30h6v6h-6zM24 30h6v6h-6zM30 30h6v6h-6zM66 30h6v6h-6zM72 30h6v6h-6zM78 30h6v6h-6zM84 30h6v6h-6zM6 36h6v6h-6zM12 36h6v6h-6zM18 36h6v6h-6zM24 36h6v6h-6zM30 36h6v6h-6zM36 36h6v6h-6zM60 36h6v6h-6zM66 36h6v6h-6zM72 36h6v6h-6zM78 36h6v6h-6zM84 36h6v6h-6zM90 36h6v6h-6zM6 42h6v6h-6zM12 42h6v6h-6zM30 42h6v6h-6zM36 42h6v6h-6zM60 42h6v6h-6zM66 42h6v6h-6zM84 42h6v6h-6zM90 42h6v6h-6zM6 48h6v6h-6zM12 48h6v6h-6zM30 48h6v6h-6zM36 48h6v6h-6zM60 48h6v6h-6zM66 48h6v6h-6zM84 48h6v6h-6zM90 48h6v6h-6zM6 54h6v6h-6zM12 54h6v6h-6zM18 54h6v6h-6zM24 54h6v6h-6zM30 54h6v6h-6zM36 54h6v6h-6zM60 54h6v6h-6zM66 54h6v6h-6zM72 54h6v6h-6zM78 54h6v6h-6zM84 54h6v6h-6zM90 54h6v6h-6zM12 60h6v6h-6zM18 60h6v6h-6zM24 60h6v6h-6zM30 60h6v6h-6zM66 60h6v6h-6zM72 60h6v6h-6zM78 60h6v6h-6zM84 60h6v6h-6zM42 66h6v6h-6zM48 66h6v6h-6zM54 66h6v6h-6zM24 72h6v6h-6zM36 72h6v6h-6zM48 72h6v6h-6zM60 72h6v6h-6zM72 72h6v6h-6z" fill="#0D0D0F"/>
-<path d="M48 6h6v6h-6zM0 12h6v6h-6zM6 12h6v6h-6zM12 12h6v6h-6zM84 12h6v6h-6zM90 12h6v6h-6zM96 12h6v6h-6zM0 18h6v6h-6zM6 18h6v6h-6zM12 18h6v6h-6zM84 18h6v6h-6zM90 18h6v6h-6zM96 18h6v6h-6zM24 84h6v6h-6zM30 84h6v6h-6zM36 84h6v6h-6zM42 84h6v6h-6zM48 84h6v6h-6zM54 84h6v6h-6zM60 84h6v6h-6zM66 84h6v6h-6zM72 84h6v6h-6z" fill="#8A8A90"/>
-<path d="M18 42h6v6h-6zM24 42h6v6h-6zM72 42h6v6h-6zM78 42h6v6h-6zM18 48h6v6h-6zM24 48h6v6h-6zM72 48h6v6h-6zM78 48h6v6h-6z" fill="#D4B26A"><animate attributeName="opacity" values="1;.1;1;1" keyTimes="0;.95;.98;1" calcMode="discrete" dur="5s" repeatCount="indefinite"/></path>
-<path d="M48 0h6v6h-6z" fill="#D4B26A"><animate attributeName="opacity" values=".3;1;.3" keyTimes="0;.5;1" dur="2.4s" repeatCount="indefinite"/></path>
-</g>
-<text x="48" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="64" letter-spacing="-1" fill="#ECE8E1">MasterPandaa</text>
-<text x="48" y="162" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#8A8A90">AI Agent Engineer &#183; QA &#183; Data &amp; Full-Stack Developer</text>
-</g>
-<circle cx="72" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.0168;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="96" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.0392;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="120" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.0616;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="144" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.084;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="168" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.1063;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="192" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.1287;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="216" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.1511;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="240" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.1735;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="264" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.1959;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="288" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.2183;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="312" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.2407;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="336" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.2631;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="360" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.2854;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="384" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.3078;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="408" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.3302;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="432" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.3526;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="456" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.375;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="480" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.3974;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="504" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.4198;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="528" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.4422;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="552" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.4646;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="576" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.4869;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="600" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.5093;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="624" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.5317;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="648" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.5541;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="672" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.5765;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="696" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.5989;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="720" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.6213;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="744" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.6437;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="768" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.666;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="792" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.6884;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="816" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.7108;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle><circle cx="840" cy="222" r="2.5" fill="#8A8A90" opacity=".7"><animate attributeName="opacity" values=".7;0;0" keyTimes="0;0.7332;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></circle>
-<g>
-<animateTransform attributeName="transform" type="translate" values="48 222;852 222;852 222" keyTimes="0;.75;1" dur="12s" repeatCount="indefinite"/>
-<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.75;.8;1" dur="12s" repeatCount="indefinite"/>
-<path fill="#D4B26A" d="M0 0 L11.47 -8.03 A14 14 0 1 0 11.47 8.03 Z"><animate attributeName="d" values="M0 0 L11.47 -8.03 A14 14 0 1 0 11.47 8.03 Z;M0 0 L13.98 -0.73 A14 14 0 1 0 13.98 0.73 Z;M0 0 L11.47 -8.03 A14 14 0 1 0 11.47 8.03 Z" dur=".4s" repeatCount="indefinite"/></path>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="MasterPandaa — Muhammad Luthfi Abdillah, AI Agent Systems, Quality Assurance, Data and Full-Stack Engineering">
+  <defs>
+    <pattern id="dot-grid-d" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.9" fill="#9BA3AB" fill-opacity="0.09"/>
+    </pattern>
+    <radialGradient id="halo-d" cx="818" cy="140" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#D4B26A" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0C0E10" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bg-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101417"/>
+      <stop offset="60%" stop-color="#0C0E10"/>
+      <stop offset="100%" stop-color="#090B0D"/>
+    </linearGradient>
+    <linearGradient id="frame-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171C20"/>
+      <stop offset="100%" stop-color="#111518"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas & Surface -->
+  <rect width="960" height="280" rx="16" fill="url(#bg-d)"/>
+  <rect width="960" height="280" rx="16" fill="url(#dot-grid-d)"/>
+  <rect width="960" height="280" rx="16" fill="url(#halo-d)"/>
+  <rect x="0.75" y="0.75" width="958.5" height="278.5" rx="15.25" fill="none" stroke="#22282E" stroke-width="1.5"/>
+
+  <!-- Top Signal Accent Bar -->
+  <line x1="52" y1="1" x2="212" y2="1" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="220" y1="1" x2="264" y2="1" stroke="#D4B26A" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Corner Registration Marks -->
+  <g stroke="#343D46" stroke-width="1" stroke-linecap="round">
+    <path d="M22 18v8M18 22h8"/>
+    <path d="M938 18v8M934 22h8"/>
+    <path d="M22 254v8M18 258h8"/>
+    <path d="M938 254v8M934 258h8"/>
+  </g>
+
+  <!-- Left Content Column -->
+  <g transform="translate(52, 46)">
+    <!-- Status Pill -->
+    <rect width="268" height="26" rx="13" fill="#13171A" stroke="#22282E" stroke-width="1"/>
+    <circle cx="15" cy="13" r="3.5" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="27" y="16.5" fill="#A7F3D0" font-family="'SF Mono', Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.9">OPEN FOR COLLABORATION &amp; PROJECTS</text>
+
+    <!-- Display Wordmark -->
+    <text x="0" y="88" fill="#F0EFEA" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.6">MasterPandaa</text>
+
+    <!-- Name & Location -->
+    <text x="0" y="122" fill="#D4B26A" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600">Muhammad Luthfi Abdillah &#183; Yogyakarta, Indonesia</text>
+
+    <!-- Role Focus -->
+    <text x="0" y="148" fill="#9BA3AB" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">AI Agent Systems &#183; Quality Assurance &#183; Data &amp; Full-Stack Engineering</text>
+
+    <!-- Domain Pill Row -->
+    <g transform="translate(0, 174)">
+      <rect width="348" height="28" rx="6" fill="#13171A" stroke="#22282E" stroke-width="1"/>
+      <circle cx="14" cy="14" r="2.5" fill="#10B981"/>
+      <text x="24" y="18" fill="#E2E8F0" font-family="'SF Mono', Consolas, monospace" font-size="11.5" font-weight="500">masterpandaa.vercel.app</text>
+      <text x="193" y="18" fill="#6B7280" font-family="'SF Mono', Consolas, monospace" font-size="11.5">/</text>
+      <text x="206" y="18" fill="#9BA3AB" font-family="'SF Mono', Consolas, monospace" font-size="11.5" font-weight="500">luthfiabdl.vercel.app</text>
+    </g>
+  </g>
+
+  <!-- Right Emblem Card: Geometric Panda -->
+  <g transform="translate(728, 50)">
+    <rect width="180" height="180" rx="20" fill="url(#frame-d)" stroke="#262E35" stroke-width="1.5"/>
+    <path d="M16 30V16h14" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M164 150v14h-14" fill="none" stroke="#D4B26A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Minimalist Geometric Panda Emblem -->
+    <g transform="translate(90, 96)">
+      <!-- Subtle Orbital Ring -->
+      <circle cx="0" cy="-2" r="68" fill="none" stroke="#10B981" stroke-width="1" stroke-opacity="0.18" stroke-dasharray="4 6"/>
+      <!-- Ears -->
+      <circle cx="-38" cy="-42" r="19" fill="#0C0E10" stroke="#2D3640" stroke-width="2"/>
+      <circle cx="38" cy="-42" r="19" fill="#0C0E10" stroke="#2D3640" stroke-width="2"/>
+      <circle cx="-38" cy="-42" r="8" fill="#1F272E"/>
+      <circle cx="38" cy="-42" r="8" fill="#1F272E"/>
+      <!-- Head Silhouette -->
+      <rect x="-54" y="-44" width="108" height="88" rx="42" fill="#F0EFEA" stroke="#2D3640" stroke-width="1.5"/>
+      <!-- Eye Patches -->
+      <ellipse cx="-22" cy="-4" rx="14" ry="18" transform="rotate(-14 -22 -4)" fill="#13171A"/>
+      <ellipse cx="22" cy="-4" rx="14" ry="18" transform="rotate(14 22 -4)" fill="#13171A"/>
+      <!-- Eyes (Emerald & Brass signal glints) -->
+      <circle cx="-21" cy="-6" r="4.5" fill="#10B981">
+        <animate attributeName="opacity" values="1;1;0.15;1;1" keyTimes="0;0.9;0.94;0.97;1" dur="5.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="21" cy="-6" r="4.5" fill="#10B981">
+        <animate attributeName="opacity" values="1;1;0.15;1;1" keyTimes="0;0.9;0.94;0.97;1" dur="5.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="-19.5" cy="-7.5" r="1.5" fill="#F0EFEA"/>
+      <circle cx="22.5" cy="-7.5" r="1.5" fill="#F0EFEA"/>
+      <!-- Nose & Subtle Smile -->
+      <rect x="-7" y="13" width="14" height="8" rx="4" fill="#13171A"/>
+      <path d="M-10 26 Q0 32 10 26" fill="none" stroke="#13171A" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Small Brass Forehead Node -->
+      <circle cx="0" cy="-29" r="3" fill="#D4B26A">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
 </svg>

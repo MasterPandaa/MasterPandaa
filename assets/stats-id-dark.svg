@@ -1,7 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="900" height="120" role="img" aria-label="Angka kunci">
-<rect x=".5" y=".5" width="899" height="119" rx="18" fill="#0D0D0F" stroke="#26262B"/>
-<line x1="249" y1="30" x2="249" y2="90" stroke="#26262B"/>
-<line x1="450" y1="30" x2="450" y2="90" stroke="#26262B"/>
-<line x1="651" y1="30" x2="651" y2="90" stroke="#26262B"/>
-<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.000;0.308" dur="2.6s" begin="0s" fill="freeze"/><text x="148.5" y="62" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#ECE8E1">3.83</text><text x="148.5" y="88" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8A8A90">IPK, S1 TI</text></g><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.173;0.481" dur="2.6s" begin="0s" fill="freeze"/><text x="349.5" y="62" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#ECE8E1">5</text><text x="349.5" y="88" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8A8A90">Peran industri</text></g><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.346;0.654" dur="2.6s" begin="0s" fill="freeze"/><text x="550.5" y="62" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#ECE8E1">23</text><text x="550.5" y="88" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8A8A90">Proyek selesai</text></g><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.519;0.827" dur="2.6s" begin="0s" fill="freeze"/><text x="751.5" y="62" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#ECE8E1">15+</text><text x="751.5" y="88" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8A8A90">Dataset Kaggle</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 128" width="960" height="128" role="img" aria-label="Ringkasan aktivitas proyek">
+  <rect x="0.75" y="0.75" width="958.5" height="126.5" rx="14" fill="#111518" stroke="#22282E" stroke-width="1.5"/>
+  <line x1="240" y1="28" x2="240" y2="100" stroke="#22282E" stroke-width="1"/>
+  <line x1="480" y1="28" x2="480" y2="100" stroke="#22282E" stroke-width="1"/>
+  <line x1="720" y1="28" x2="720" y2="100" stroke="#22282E" stroke-width="1"/>
+
+  <g transform="translate(120, 0)">
+    <rect x="-14" y="24" width="28" height="2.5" rx="1.25" fill="#10B981"/>
+    <text x="0" y="69" text-anchor="middle" fill="#F0EFEA" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-1">5</text>
+    <text x="0" y="94" text-anchor="middle" fill="#9BA3AB" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Proyek Industri &amp; Klien</text>
+  </g>
+  <g transform="translate(360, 0)">
+    <rect x="-14" y="24" width="28" height="2.5" rx="1.25" fill="#D4B26A"/>
+    <text x="0" y="69" text-anchor="middle" fill="#F0EFEA" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-1">20+</text>
+    <text x="0" y="94" text-anchor="middle" fill="#9BA3AB" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Repositori Open-Source</text>
+  </g>
+  <g transform="translate(600, 0)">
+    <rect x="-14" y="24" width="28" height="2.5" rx="1.25" fill="#10B981"/>
+    <text x="0" y="69" text-anchor="middle" fill="#F0EFEA" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-1">15+</text>
+    <text x="0" y="94" text-anchor="middle" fill="#9BA3AB" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Dataset Terbuka Kaggle</text>
+  </g>
+  <g transform="translate(840, 0)">
+    <rect x="-14" y="24" width="28" height="2.5" rx="1.25" fill="#D4B26A"/>
+    <text x="0" y="69" text-anchor="middle" fill="#F0EFEA" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-0.8">ID / EN</text>
+    <text x="0" y="94" text-anchor="middle" fill="#9BA3AB" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Kolaborasi Proyek</text>
+  </g>
 </svg>
