@@ -1,6 +1,6 @@
 <div align="center">
 
-<img alt="MasterPandaa — Dark Dojo Hero" src="assets/banner-hero.png" width="100%">
+<img alt="MasterPandaa — Sumi-e Ink Wash Hero" src="assets/banner-hero.png" width="100%">
 
 <br/>
 
@@ -8,11 +8,11 @@
 
 <br/><br/>
 
-[![Website](https://img.shields.io/badge/Website-masterpandaa.vercel.app-10B981?style=flat-square&logo=vercel&logoColor=white)](https://masterpandaa.vercel.app)
-[![Mirror](https://img.shields.io/badge/Alt-luthfiabdl.vercel.app-22282E?style=flat-square&logo=vercel&logoColor=white)](https://luthfiabdl.vercel.app)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Mulai%20Chat-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/62895640311157)
-[![Email](https://img.shields.io/badge/Email-luthfiabd.14%40gmail.com-D4B26A?style=flat-square&logo=gmail&logoColor=0C0E10)](mailto:luthfiabd.14@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-luthfiabdl-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luthfiabdl/)
+[![Website](https://img.shields.io/badge/Website-masterpandaa.vercel.app-F2EFE8?style=flat-square&logo=vercel&logoColor=0C0C0D&labelColor=18181A)](https://masterpandaa.vercel.app)
+[![Mirror](https://img.shields.io/badge/Alt-luthfiabdl.vercel.app-2C2C30?style=flat-square&logo=vercel&logoColor=F2EFE8&labelColor=18181A)](https://luthfiabdl.vercel.app)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Mulai%20Chat-2C2C30?style=flat-square&logo=whatsapp&logoColor=F2EFE8&labelColor=18181A)](https://wa.me/62895640311157)
+[![Email](https://img.shields.io/badge/Email-luthfiabd.14%40gmail.com-2C2C30?style=flat-square&logo=gmail&logoColor=F2EFE8&labelColor=18181A)](mailto:luthfiabd.14@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-luthfiabdl-2C2C30?style=flat-square&logo=linkedin&logoColor=F2EFE8&labelColor=18181A)](https://www.linkedin.com/in/luthfiabdl/)
 
 </div>
 
@@ -24,7 +24,7 @@ Butuh rekan kerja untuk mengawal rilis, merancang alur otomasi, atau membangun p
 
 <br/>
 
-<img alt="Ringkasan proyek MasterPandaa dan log kontribusi Git beranimasi" src="assets/stats-id.svg" width="100%">
+<img alt="Ringkasan proyek MasterPandaa dan log kontribusi Git Sumi-e Go beranimasi" src="assets/stats-id.svg" width="100%">
 
 <br/>
 
