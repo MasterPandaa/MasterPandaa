@@ -1,6 +1,6 @@
 <div align="center">
 
-<img alt="MasterPandaa — Sumi-e Ink Wash Hero" src="assets/banner-hero.png" width="100%">
+<img alt="MasterPandaa Sumi-e Ink Wash Hero" src="assets/banner-hero.png" width="100%">
 
 <br/>
 
@@ -8,19 +8,19 @@
 
 <br/><br/>
 
-[![Website](https://img.shields.io/badge/Website-masterpandaa.vercel.app-F2EFE8?style=flat-square&logo=vercel&logoColor=0C0C0D&labelColor=18181A)](https://masterpandaa.vercel.app)
-[![Mirror](https://img.shields.io/badge/Alt-luthfiabdl.vercel.app-2C2C30?style=flat-square&logo=vercel&logoColor=F2EFE8&labelColor=18181A)](https://luthfiabdl.vercel.app)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Mulai%20Chat-2C2C30?style=flat-square&logo=whatsapp&logoColor=F2EFE8&labelColor=18181A)](https://wa.me/62895640311157)
-[![Email](https://img.shields.io/badge/Email-luthfiabd.14%40gmail.com-2C2C30?style=flat-square&logo=gmail&logoColor=F2EFE8&labelColor=18181A)](mailto:luthfiabd.14@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-luthfiabdl-2C2C30?style=flat-square&logo=linkedin&logoColor=F2EFE8&labelColor=18181A)](https://www.linkedin.com/in/luthfiabdl/)
+[![Portofolio](https://img.shields.io/badge/Portofolio-masterpandaa.vercel.app-F2EFE8?style=flat-square&logo=vercel&logoColor=0C0C0D&labelColor=18181A)](https://masterpandaa.vercel.app)
+[![Brief Email](https://img.shields.io/badge/Email-Kirim%20Brief%20Proyek-2C2C30?style=flat-square&logo=gmail&logoColor=F2EFE8&labelColor=18181A)](mailto:luthfiabd.14@gmail.com?subject=Kolaborasi%20Proyek%20dengan%20MasterPandaa)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Diskusi%20Scope-2C2C30?style=flat-square&logo=whatsapp&logoColor=F2EFE8&labelColor=18181A)](https://wa.me/62895640311157)
 
 </div>
 
 <br/>
 
-Saya membangun, menguji, dan merilis perangkat lunak yang siap dipakai di produksi. Berbasis di Yogyakarta, Indonesia, fokus harian saya mencakup otomasi AI agent, quality assurance, pipeline data, serta aplikasi web dan mobile full-stack.
+**Saya membangun perkakas yang benar-benar dipakai engineer, dan membongkar bug rilis sebelum sampai ke pengguna.**
 
-Butuh rekan kerja untuk mengawal rilis, merancang alur otomasi, atau membangun produk web dari nol? Saya terbuka untuk kolaborasi proyek, pengerjaan freelance, audit QA, maupun kerjasama open-source jangka panjang.
+Kebanyakan developer memilih satu sisi: menulis fitur atau mencari celah. Dari Yogyakarta, saya mengerjakan keduanya: membangun aplikasi web full-stack, ekstensi browser offline, dan alur kerja multi-agent, sekaligus menjalankan pengujian E2E, kontrak REST API, serta audit RBAC pada perangkat lunak manufaktur di lingkungan produksi.
+
+Tersedia untuk proyek freelance berskop jelas, audit QA pra-rilis, dan kolaborasi open-source. [Kirim brief proyek lewat email](mailto:luthfiabd.14@gmail.com?subject=Kolaborasi%20Proyek%20dengan%20MasterPandaa) atau [diskusikan scope di WhatsApp](https://wa.me/62895640311157) dengan target jadwal Anda.
 
 <br/>
 
@@ -28,97 +28,79 @@ Butuh rekan kerja untuk mengawal rilis, merancang alur otomasi, atau membangun p
 
 <br/>
 
-## Proyek &amp; Karya Aktif
-
-Seluruh proyek yang saya kerjakan terbagi ke dalam empat jalur rekayasa. Klik repositori publik mana saja untuk meninjau kode, mencobanya secara lokal, atau membuka issue untuk berdiskusi.
+## Kode Open-Source &amp; Repositori Publik
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>AI Agent &amp; Otomasi</h3>
+      <h3>AI Agent &amp; Benchmark Keamanan</h3>
       <ul>
-        <li><a href="https://github.com/MasterPandaa/UltimateGravity"><b>UltimateGravity</b></a> — Perangkat rekayasa otonom untuk Google Antigravity dengan integrasi MCP, skrip PowerShell, dan benchmark verifikasi otomatis.</li>
-        <li><b>ASSRI</b> <i>(privat)</i> — Simulator telekonsultasi berbasis Laravel yang terhubung ke alur n8n multi-agent (Gemini, OpenAI, Llama) untuk skrining awal dan reservasi jadwal.</li>
-        <li><a href="https://github.com/MasterPandaa/Prompt-Engineering-Collection"><b>Prompt-Engineering-Collection</b></a> — Benchmark keamanan analisis statis (SAST) untuk mengevaluasi kode hasil LLM pada 218 eksperimen prompt.</li>
+        <li><a href="https://github.com/MasterPandaa/UltimateGravity"><b>UltimateGravity</b></a>: Perangkat rekayasa otonom untuk Google Antigravity dengan integrasi MCP, skrip PowerShell, dan benchmark verifikasi otomatis.</li>
+        <li><a href="https://github.com/MasterPandaa/Prompt-Engineering-Collection"><b>Prompt-Engineering-Collection</b></a>: Benchmark keamanan analisis statis (SAST) untuk mengevaluasi kode hasil LLM pada 218 eksperimen prompt.</li>
+        <li><a href="https://github.com/MasterPandaa/JansenAI"><b>JansenAI</b></a>: Agen dialog NLP ringan berbasis prapemrosesan NLTK, vektor TF-IDF, dan pencocokan cosine similarity.</li>
       </ul>
-      <code>Python</code> <code>MCP</code> <code>n8n</code> <code>Gemini API</code> <code>Semgrep</code>
+      <code>Python</code> <code>MCP</code> <code>n8n</code> <code>Gemini API</code> <code>Semgrep</code> <code>Bandit</code>
     </td>
     <td width="50%" valign="top">
       <h3>Perkakas QA &amp; Ekstensi Browser</h3>
       <ul>
-        <li><a href="https://github.com/MasterPandaa/Qando"><b>Qando</b></a> — Ekstensi gratis 100% offline untuk Chrome, Edge, Opera &amp; Firefox yang mengubah webcam menjadi kamera QR code virtual 720p.</li>
-        <li><a href="https://github.com/MasterPandaa/Mimik-Plus"><b>Mimik-Plus</b></a> — Ekstensi lokal-pertama untuk merekam aktivitas browser menjadi panduan langkah-langkah, PDF, atau video bernarasi dalam satu alur.</li>
-        <li><a href="https://github.com/MasterPandaa/Virtual-Printer-V2"><b>Virtual-Printer-V2</b></a> — Emulator printer jaringan RAW TCP/IP 4-port untuk parsing struk ESC/POS dan inspeksi hex.</li>
+        <li><a href="https://github.com/MasterPandaa/Qando"><b>Qando</b></a>: Ekstensi gratis 100% offline untuk Chrome, Edge, Opera, dan Firefox yang mengubah webcam menjadi kamera QR code virtual 720p.</li>
+        <li><a href="https://github.com/MasterPandaa/Mimik-Plus"><b>Mimik-Plus</b></a>: Ekstensi browser yang berjalan penuh di perangkat lokal untuk merekam alur kerja menjadi panduan langkah demi langkah, PDF, atau video bernarasi.</li>
+        <li><a href="https://github.com/MasterPandaa/Virtual-Printer-V2"><b>Virtual-Printer-V2</b></a>: Emulator printer jaringan RAW TCP/IP 4-port untuk parsing struk ESC/POS dan inspeksi hex dump.</li>
       </ul>
-      <code>TypeScript</code> <code>WebRTC</code> <code>Manifest V3</code> <code>IndexedDB</code> <code>Playwright</code>
+      <code>TypeScript</code> <code>WebRTC</code> <code>Manifest V3</code> <code>IndexedDB</code> <code>Playwright</code> <code>PyTest</code> <code>Jira</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Web Full-Stack &amp; Aplikasi Mobile</h3>
+      <h3>Sistem Web Full-Stack</h3>
       <ul>
-        <li><a href="https://github.com/MasterPandaa/Jogjacare"><b>Jogjacare</b></a> — Platform layanan kesehatan modular untuk Yogyakarta berbasis Laravel 11, Livewire 3, dan Spatie RBAC.</li>
-        <li><a href="https://github.com/MasterPandaa/Healtisin"><b>Healtisin</b></a> — Aplikasi telekonsultasi web dengan asisten triase AI percakapan dan pembayaran Midtrans.</li>
-        <li><a href="https://github.com/MasterPandaa/SPMB"><b>SPMB</b></a> &amp; <a href="https://github.com/MasterPandaa/Flowerhub"><b>Flowerhub</b></a> — SaaS pendaftaran multi-tenant dengan ekspor laporan otomatis, serta toko e-commerce dengan integrasi Midtrans.</li>
-        <li><b>SatuAMC &amp; Sistem Rumah Sakit</b> <i>(privat)</i> — Tiga aplikasi web operasional rumah sakit beserta klien mobile Flutter pendamping.</li>
+        <li><a href="https://github.com/MasterPandaa/Jogjacare"><b>Jogjacare</b></a>: Platform layanan kesehatan modular untuk Yogyakarta berbasis Laravel 11, Livewire 3, dan Spatie RBAC.</li>
+        <li><a href="https://github.com/MasterPandaa/Healtisin"><b>Healtisin</b></a>: Aplikasi telekonsultasi web yang memadukan asisten triase AI percakapan dengan pembayaran Midtrans.</li>
+        <li><a href="https://github.com/MasterPandaa/Flowerhub"><b>Flowerhub</b></a>: Toko e-commerce florist berbasis Laravel 11 dengan pembayaran Midtrans dan pelacakan pesanan.</li>
       </ul>
-      <code>React 19</code> <code>Next.js 16</code> <code>Laravel 11</code> <code>Flutter</code> <code>Tailwind CSS</code>
+      <code>React 19</code> <code>Next.js 16</code> <code>Laravel 11</code> <code>Flutter</code> <code>Tailwind CSS</code> <code>PostgreSQL</code> <code>MySQL</code>
     </td>
     <td width="50%" valign="top">
       <h3>Pipeline Data &amp; Applied ML</h3>
       <ul>
-        <li><a href="https://github.com/MasterPandaa/CineGraph-AI"><b>CineGraph-AI</b></a> — Mesin rekomendasi film dengan node embedding GraphSAGE dan pencarian cosine similarity di Streamlit.</li>
-        <li><a href="https://github.com/MasterPandaa/ML-Visual"><b>ML-Visual</b></a> — Visualizer machine learning interaktif berbasis Next.js 16, React 19, dan D3.js yang berjalan penuh di sisi klien.</li>
-        <li><a href="https://github.com/MasterPandaa/AirBnB-Cloudera"><b>AirBnB-Cloudera</b></a> — Pipeline Hadoop MapReduce untuk memproses 74.111 data harga Airbnb di atas HDFS.</li>
-        <li><a href="https://github.com/MasterPandaa/Sentilytics-AI"><b>Sentilytics-AI</b></a> &amp; <a href="https://github.com/MasterPandaa/Tokprice-Predictor"><b>Tokprice-Predictor</b></a> — Dasbor sentimen NLP dan aplikasi prediksi harga, dilengkapi 15+ <a href="https://www.kaggle.com/pandaa12">dataset terbuka Kaggle</a>.</li>
+        <li><a href="https://github.com/MasterPandaa/CineGraph-AI"><b>CineGraph-AI</b></a>: Mesin rekomendasi film dengan node embedding GraphSAGE dan pencarian cosine similarity di Streamlit.</li>
+        <li><a href="https://github.com/MasterPandaa/ML-Visual"><b>ML-Visual</b></a>: Visualizer machine learning interaktif berbasis Next.js 16, React 19, dan D3.js yang berjalan penuh di sisi klien.</li>
+        <li><a href="https://github.com/MasterPandaa/AirBnB-Cloudera"><b>AirBnB-Cloudera</b></a>: Pipeline Hadoop MapReduce untuk menganalisis 74.111 data harga Airbnb di HDFS, bersama <a href="https://github.com/MasterPandaa/Sentilytics-AI"><b>Sentilytics-AI</b></a> dan <a href="https://github.com/MasterPandaa/Tokprice-Predictor"><b>Tokprice-Predictor</b></a>.</li>
       </ul>
-      <code>PyTorch Geometric</code> <code>Scikit-Learn</code> <code>Hadoop</code> <code>Spark</code> <code>D3.js</code>
+      <code>PyTorch Geometric</code> <code>Scikit-Learn</code> <code>Hadoop</code> <code>Spark</code> <code>D3.js</code> <code>Docker</code>
     </td>
   </tr>
 </table>
 
-<sub>Lihat seluruh 26 repositori (20 publik, 6 privat) di [METADATA_MANIFEST.md](METADATA_MANIFEST.md).</sub>
+<sub>Indeks lengkap 26 repositori (20 publik, 6 privat): [METADATA_MANIFEST.md](METADATA_MANIFEST.md).</sub>
 
-## Pengalaman Industri &amp; Klien
+## Rekam Jejak Produksi &amp; Klien
 
 | Periode | Peran &amp; Organisasi | Hasil Kerja &amp; Verifikasi |
 | :--- | :--- | :--- |
-| Agu 2026 sampai Sekarang | **Quality Assurance Intern**, PT Stechoq Robotika Indonesia *(Yogyakarta)* | Menjalankan pengujian E2E, fungsional, boundary-value, dan regresi pada sistem MES web dan tablet. Memverifikasi kontrak REST API, hak akses RBAC, dan ekspor Excel sebelum keputusan rilis Go/No-Go di Jira. |
-| Mar 2025 sampai Jan 2026 | **Full-Stack Developer Intern**, PT Global Data Inspirasi *(Remote)* | Membangun ASSRI, simulator telekonsultasi klinis berbasis Laravel yang terhubung ke alur n8n multi-agent (Gemini, OpenAI, Llama) untuk skrining awal pasien dan jadwal dokter. |
-| Jul sampai Agu 2025 | **Freelance Full-Stack Developer**, SDIT Luqman Al Hakim *(Remote)* | Merilis portal web Laravel dan CMS kustom berisi 15+ modul admin yang diuji secara bertahap agar staf dapat memperbarui konten secara mandiri. |
-| Mei sampai Jun 2025 | **Freelance Full-Stack Developer**, Life Media *(Remote)* | Merancang SaaS pendaftaran (SPMB) multi-tenant berbasis Laravel lengkap dengan verifikasi dokumen dan ekspor otomatis PDF/Excel. |
-| Okt 2024 sampai Jan 2025 | **Full-Stack Developer Intern**, RS AMC Muhammadiyah Yogyakarta *(Onsite)* | Mengirimkan tiga sistem web rumah sakit: arsip MCU, persetujuan cuti dengan kelulusan uji black-box 100%, serta presensi GPS + foto wajah. Turut membangun aplikasi mobile SatuAMC dengan Flutter. |
+| Agu 2026 – Sekarang | **Quality Assurance Intern**, PT Stechoq Robotika Indonesia *(Yogyakarta)* | Menjalankan pengujian E2E, fungsional, boundary-value, dan regresi pada sistem MES web dan tablet. Memverifikasi kontrak REST API, hak akses RBAC, dan ekspor Excel sebelum keputusan rilis Go/No-Go di Jira. |
+| Mar 2025 – Jan 2026 | **Full-Stack Developer Intern**, PT Global Data Inspirasi *(Remote)* | Membangun **ASSRI** *(privat)*, simulator telekonsultasi klinis berbasis Laravel yang terhubung ke alur n8n multi-agent (Gemini, OpenAI, Llama) untuk skrining awal pasien dan jadwal dokter. |
+| Jul – Agu 2025 | **Freelance Full-Stack Developer**, SDIT Luqman Al Hakim *(Remote)* | Merilis portal web Laravel dan CMS kustom berisi 15+ modul admin agar staf non-teknis dapat mengelola konten secara mandiri. |
+| Mei – Jun 2025 | **Freelance Full-Stack Developer**, Life Media *(Remote)* | Merancang SaaS pendaftaran multi-tenant [SPMB](https://github.com/MasterPandaa/SPMB) berbasis Laravel lengkap dengan verifikasi dokumen dan ekspor otomatis PDF/Excel. |
+| Okt 2024 – Jan 2025 | **Full-Stack Developer Intern**, RS AMC Muhammadiyah Yogyakarta *(Onsite)* | Membangun dan merilis tiga sistem web rumah sakit: arsip MCU, persetujuan cuti dengan kelulusan uji black-box 100%, serta presensi GPS + foto wajah, ditambah aplikasi mobile **SatuAMC** dengan Flutter. |
 
-## Stack &amp; Perkakas Utama
+## Skema Kerjasama
 
-| Jalur | Teknologi &amp; Alat |
-| :--- | :--- |
-| **AI Agent &amp; Otomasi** | `MCP` `n8n` `Gemini API` `OpenAI` `Llama` `Prompt Engineering` |
-| **QA &amp; Pengujian Keamanan** | `Playwright` `REST API Testing` `Audit RBAC` `Semgrep` `Bandit` `PyTest` `Jira` |
-| **Web, Mobile &amp; Ekstensi** | `TypeScript` `React 19` `Next.js 16` `Laravel 11` `Flutter` `Manifest V3` `Tailwind CSS` `Figma` |
-| **Data, ML &amp; Infrastruktur** | `Python` `Scikit-Learn` `PyTorch Geometric` `Hadoop` `Spark` `PostgreSQL` `MySQL` `Docker` |
-
-## Kolaborasi &amp; Kerjasama Proyek
-
-Mencari partner teknis untuk membangun produk, mengawal kualitas rilis, atau mengembangkan perkakas open-source bersama? Berikut area yang siap dikerjakan:
-
-| Jalur Kolaborasi | Ruang Lingkup Kerjasama | Cocok Untuk |
-| :--- | :--- | :--- |
-| **Pengembangan Web &amp; Produk** | SaaS full-stack, dasbor internal, CMS kustom, dan ekstensi browser Manifest V3. | Founder, UMKM, tim produk |
-| **AI Agent &amp; Otomasi Alur Kerja** | Pipeline multi-langkah n8n, integrasi tool MCP, perekam dokumentasi, dan asisten triase LLM. | Tim operasional, startup, builder |
-| **Audit QA &amp; Kesiapan Rilis** | Otomasi E2E Playwright, uji kontrak API, cek RBAC/keamanan, dan sign-off Go/No-Go pra-rilis. | Tim engineering sebelum rilis |
-| **Data &amp; Ko-Kreasi Open-Source** | Pipeline scraping otomatis, prototipe ML, visualisasi interaktif, dan kurasi dataset publik. | Data builder, maintainer OSS |
+- **Pengembangan Fitur &amp; MVP**: Portal SaaS, dasbor internal, atau ekstensi browser Manifest V3 dengan ruang lingkup terukur, repositori rapi, dan dokumentasi serah terima.
+- **Audit QA &amp; Kesiapan Rilis**: Pengujian E2E Playwright, verifikasi kontrak REST API, dan uji batas RBAC sebelum jadwal deploy.
+- **Alur Kerja AI &amp; Ko-Kreasi Open-Source**: Otomasi multi-agent n8n/MCP atau kolaborasi proyek terbuka. Buka issue di salah satu repositori di atas atau kirim spesifikasi langsung.
 
 <br/>
 
 <a href="https://masterpandaa.vercel.app">
-<img alt="Kolaborasi dengan MasterPandaa — Proyek, Freelance dan Media Sosial" src="assets/banner-footer-id.png" width="100%">
+<img alt="Lihat Portofolio Live MasterPandaa, Skema Kerjasama dan Media Sosial" src="assets/banner-footer-id.png" width="100%">
 </a>
 
 <br/>
 
 <div align="center">
 
-[masterpandaa.vercel.app](https://masterpandaa.vercel.app) &nbsp;&bull;&nbsp; [luthfiabdl.vercel.app](https://luthfiabdl.vercel.app) &nbsp;&bull;&nbsp; [Email](mailto:luthfiabd.14@gmail.com) &nbsp;&bull;&nbsp; [WhatsApp](https://wa.me/62895640311157) &nbsp;&bull;&nbsp; [LinkedIn](https://www.linkedin.com/in/luthfiabdl/) &nbsp;&bull;&nbsp; [Kaggle](https://www.kaggle.com/pandaa12) &nbsp;&bull;&nbsp; [Instagram](https://instagram.com/luthfiabdl_)
+[masterpandaa.vercel.app](https://masterpandaa.vercel.app) &nbsp;&bull;&nbsp; [luthfiabdl.vercel.app](https://luthfiabdl.vercel.app) &nbsp;&bull;&nbsp; [Email](mailto:luthfiabd.14@gmail.com?subject=Kolaborasi%20Proyek%20dengan%20MasterPandaa) &nbsp;&bull;&nbsp; [WhatsApp](https://wa.me/62895640311157) &nbsp;&bull;&nbsp; [LinkedIn](https://www.linkedin.com/in/luthfiabdl/) &nbsp;&bull;&nbsp; [Kaggle](https://www.kaggle.com/pandaa12) &nbsp;&bull;&nbsp; [Instagram](https://instagram.com/luthfiabdl_)
 
 </div>
