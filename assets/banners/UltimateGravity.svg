@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="UltimateGravity — Autonomous software engineering harness for Google Antigravity">
+  <defs>
+    <pattern id="grid-ug" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#ECE8E1" fill-opacity="0.04"/>
+    </pattern>
+    <radialGradient id="halo-ug" cx="138" cy="140" r="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D4B26A" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0D0D0F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bg-ug" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131317"/>
+      <stop offset="55%" stop-color="#0D0D0F"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <linearGradient id="card-ug" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A1A20" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#101014" stop-opacity="0.98"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="960" height="280" rx="12" fill="url(#bg-ug)"/>
+  <rect width="960" height="280" rx="12" fill="url(#grid-ug)"/>
+  <rect width="960" height="280" rx="12" fill="url(#halo-ug)"/>
+
+  <!-- Border & Top Accent -->
+  <rect x="1" y="1" width="958" height="278" rx="11" fill="none" stroke="#26262B" stroke-width="1.5"/>
+  <line x1="48" y1="1" x2="260" y2="1" stroke="#D4B26A" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Left Emblem Frame -->
+  <g transform="translate(48, 50)">
+    <rect width="180" height="180" rx="18" fill="url(#card-ug)" stroke="#2A2A32" stroke-width="1.5"/>
+    <rect x="2" y="2" width="176" height="176" rx="16" fill="none" stroke="#D4B26A" stroke-width="1" stroke-opacity="0.22"/>
+    <path d="M 14 26 L 14 14 L 26 14" fill="none" stroke="#D4B26A" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 166 154 L 166 166 L 154 166" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Orbital Verified Check-Gate Emblem -->
+    <g transform="translate(90, 90)">
+      <ellipse cx="0" cy="0" rx="56" ry="24" transform="rotate(-24)" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.55"/>
+      <circle cx="0" cy="0" r="38" fill="#141419" stroke="#D4B26A" stroke-width="2"/>
+      <circle cx="48" cy="-21" r="4" fill="#38BDF8"/>
+      <circle cx="-46" cy="20" r="3" fill="#D4B26A"/>
+      <!-- Terminal Chevron + Verified Check -->
+      <path d="M -22 -10 L -10 0 L -22 10" fill="none" stroke="#ECE8E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="-6" y1="10" x2="4" y2="10" stroke="#8A8A90" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 6 0 L 13 8 L 25 -9" fill="none" stroke="#D4B26A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- Header Badges Row -->
+  <g transform="translate(256, 48)">
+    <rect width="194" height="24" rx="4" fill="#2A2416" stroke="#D4B26A" stroke-width="1.2"/>
+    <circle cx="12" cy="12" r="3.5" fill="#D4B26A"/>
+    <text x="22" y="15.5" fill="#E8CE8E" font-family="'SF Mono', Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">AI AGENT HARNESS &amp; QA</text>
+
+    <g transform="translate(204, 0)">
+      <rect width="108" height="24" rx="4" fill="#141419" stroke="#26262B" stroke-width="1"/>
+      <circle cx="12" cy="12" r="3" fill="#38BDF8"/>
+      <text x="22" y="15.5" fill="#A1A1AA" font-family="'SF Mono', Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.5">OPEN SOURCE</text>
+    </g>
+  </g>
+
+  <!-- Title -->
+  <text x="256" y="110" fill="#ECE8E1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-0.6">UltimateGravity</text>
+
+  <!-- Two-Line Description -->
+  <text x="256" y="138" fill="#A1A1AA" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Autonomous software engineering harness for Google Antigravity</text>
+  <text x="256" y="158" fill="#8A8A90" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">with verified execution, no assumed fixes, and benchmarks.</text>
+
+  <!-- Tech Stack Pills -->
+  <g transform="translate(256, 178)">
+    <rect width="68" height="24" rx="4" fill="#15151A" stroke="#2A2A32" stroke-width="1"/>
+    <text x="34" y="16" fill="#CBD5E1" font-family="'SF Mono', Consolas, monospace" font-size="10.5" font-weight="500" text-anchor="middle">Python</text>
+  </g>
+  <g transform="translate(332, 178)">
+    <rect width="94" height="24" rx="4" fill="#15151A" stroke="#2A2A32" stroke-width="1"/>
+    <text x="47" y="16" fill="#CBD5E1" font-family="'SF Mono', Consolas, monospace" font-size="10.5" font-weight="500" text-anchor="middle">PowerShell</text>
+  </g>
+  <g transform="translate(434, 178)">
+    <rect width="54" height="24" rx="4" fill="#15151A" stroke="#2A2A32" stroke-width="1"/>
+    <text x="27" y="16" fill="#CBD5E1" font-family="'SF Mono', Consolas, monospace" font-size="10.5" font-weight="500" text-anchor="middle">MCP</text>
+  </g>
+  <g transform="translate(496, 178)">
+    <rect width="94" height="24" rx="4" fill="#15151A" stroke="#2A2A32" stroke-width="1"/>
+    <text x="47" y="16" fill="#CBD5E1" font-family="'SF Mono', Consolas, monospace" font-size="10.5" font-weight="500" text-anchor="middle">Playwright</text>
+  </g>
+
+  <!-- Bottom Metadata Row -->
+  <g transform="translate(256, 228)">
+    <path d="M 8 0 C 3.58 0 0 3.58 0 8 C 0 11.54 2.29 14.53 5.47 15.59 C 5.87 15.66 6.02 15.42 6.02 15.21 C 6.02 15.02 6.01 14.39 6.01 13.72 C 4 14.09 3.48 13.23 3.32 12.78 C 3.23 12.55 2.84 11.84 2.5 11.65 C 2.22 11.5 1.82 11.13 2.49 11.12 C 3.12 11.11 3.57 11.7 3.72 11.94 C 4.44 13.15 5.59 12.81 6.05 12.6 C 6.12 12.08 6.33 11.73 6.56 11.53 C 4.78 11.33 2.92 10.64 2.92 7.58 C 2.92 6.71 3.23 5.99 3.74 5.43 C 3.66 5.23 3.38 4.41 3.82 3.31 C 3.82 3.31 4.49 3.1 6.02 4.13 C 6.66 3.95 7.34 3.86 8.02 3.86 C 8.7 3.86 9.38 3.95 10.02 4.13 C 11.55 3.09 12.22 3.31 12.22 3.31 C 12.66 4.41 12.38 5.23 12.3 5.43 C 12.81 5.99 13.12 6.7 13.12 7.58 C 13.12 10.65 11.25 11.33 9.47 11.53 C 9.76 11.78 10.01 12.26 10.01 13.01 C 10.01 14.08 10 14.94 10 15.21 C 10 15.42 10.15 15.67 10.55 15.59 C 13.71 14.53 16 11.53 16 8 C 16 3.58 12.42 0 8 0 Z" fill="#8A8A90"/>
+    <text x="24" y="12.5" fill="#A1A1AA" font-family="'SF Mono', Consolas, monospace" font-size="12" font-weight="500">MasterPandaa / UltimateGravity</text>
+    <rect x="262" y="-1" width="66" height="18" rx="3" fill="#141419" stroke="#26262B" stroke-width="1"/>
+    <circle cx="272" cy="8" r="2.5" fill="#10B981"/>
+    <text x="280" y="11.5" fill="#A1A1AA" font-family="'SF Mono', Consolas, monospace" font-size="9" font-weight="600">ACTIVE</text>
+  </g>
+</svg>

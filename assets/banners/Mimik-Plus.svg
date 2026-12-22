@@ -75,12 +75,12 @@
   <!-- Header Badges Row (y: 50) -->
   <g transform="translate(256, 50)">
     <!-- Category Pill -->
-    <rect width="206.2" height="24" rx="4" fill="#312E81" fill-opacity="0.32" stroke="#6366F1" stroke-width="1.2"/>
+    <rect width="234" height="24" rx="4" fill="#312E81" fill-opacity="0.32" stroke="#6366F1" stroke-width="1.2"/>
     <circle cx="12" cy="12" r="3.5" fill="#6366F1"/>
     <text x="22" y="15.5" fill="#A5B4FC" font-family="'SF Mono', Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1">BROWSER WORKFLOW AUTOMATION</text>
 
     <!-- Official Repo Badge -->
-    <g transform="translate(216.2, 0)">
+    <g transform="translate(244, 0)">
       <rect width="108" height="24" rx="4" fill="#141422" stroke="#25253A" stroke-width="1"/>
       <circle cx="12" cy="12" r="3" fill="#10B981"/>
       <text x="22" y="15.5" fill="#94A3B8" font-family="'SF Mono', Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.5">OFFICIAL REPO</text>
@@ -91,7 +91,7 @@
   <text x="256" y="112" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="-0.6">Mimik Plus</text>
 
   <!-- Subtitle / Value Proposition (y: 142) -->
-  <text x="256" y="142" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Local-First Workflow Auto-Capture &amp; Multimodal Guide Generator</text>
+  <text x="256" y="142" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Turn any browser task into a step-by-step guide, PDF, or narrated video in one pass.</text>
 
   <!-- Tech Stack Pills (y: 168) -->
   

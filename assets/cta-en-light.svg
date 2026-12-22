@@ -6,20 +6,20 @@
 <rect x=".5" y=".5" width="899" height="119" rx="18" fill="#F3F2EF" stroke="#DAD8D2"/>
 <rect x="40" y="32" width="190" height="56" rx="28" fill="#9C7A2E"/>
 <text x="135" y="66" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#F3F2EF">Get in touch</text>
-<text x="256" y="66" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#6B6B72">Open to roles, freelance and open-source work.</text>
+<text x="256" y="66" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#57575E">Open to QA, AI agent, data &amp; full-stack roles.</text>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0;6 0;12 0;6 0;0 0" keyTimes="0;.25;.5;.75;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
 <g transform="translate(690 48)">
-<use href="#f1" fill="#6B6B72"><animate attributeName="opacity" values="1;0" keyTimes="0;.5" calcMode="discrete" dur="3s" repeatCount="indefinite"/></use>
-<use href="#f2" fill="#6B6B72" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;.5" calcMode="discrete" dur="3s" repeatCount="indefinite"/></use>
+<use href="#f1" fill="#57575E"><animate attributeName="opacity" values="1;0" keyTimes="0;.5" calcMode="discrete" dur="3s" repeatCount="indefinite"/></use>
+<use href="#f2" fill="#57575E" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;.5" calcMode="discrete" dur="3s" repeatCount="indefinite"/></use>
 </g>
 <g transform="translate(740 48)">
-<use href="#f1" fill="#6B6B72"><animate attributeName="opacity" values="1;0" keyTimes="0;.5" calcMode="discrete" dur="3s" repeatCount="indefinite"/></use>
-<use href="#f2" fill="#6B6B72" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;.5" calcMode="discrete" dur="3s" repeatCount="indefinite"/></use>
+<use href="#f1" fill="#57575E"><animate attributeName="opacity" values="1;0" keyTimes="0;.5" calcMode="discrete" dur="3s" repeatCount="indefinite"/></use>
+<use href="#f2" fill="#57575E" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;.5" calcMode="discrete" dur="3s" repeatCount="indefinite"/></use>
 </g>
 <g transform="translate(790 48)">
-<use href="#f1" fill="#6B6B72"><animate attributeName="opacity" values="1;0" keyTimes="0;.5" calcMode="discrete" dur="3s" repeatCount="indefinite"/></use>
-<use href="#f2" fill="#6B6B72" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;.5" calcMode="discrete" dur="3s" repeatCount="indefinite"/></use>
+<use href="#f1" fill="#57575E"><animate attributeName="opacity" values="1;0" keyTimes="0;.5" calcMode="discrete" dur="3s" repeatCount="indefinite"/></use>
+<use href="#f2" fill="#57575E" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;.5" calcMode="discrete" dur="3s" repeatCount="indefinite"/></use>
 </g>
 </g>
 </svg>
