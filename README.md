@@ -18,9 +18,9 @@
 
 **AI Agent Engineer · Quality Assurance · Data & Full-Stack Developer.**
 
-I am **Muhammad Luthfi Abdillah** (`MasterPandaa`), based in **Sleman, Yogyakarta, Indonesia** and open to relocation across Indonesia or remote roles. I build full-stack web apps, offline browser extensions, data pipelines, and multi-agent workflows, and I run E2E, REST API, and RBAC release gates on live manufacturing software before bugs reach users.
+I am **Muhammad Luthfi Abdillah** (`MasterPandaa`), based in **Sleman, Yogyakarta**. I build full-stack web apps, offline browser extensions, data pipelines, and multi-agent workflows, and I run E2E, REST API, and RBAC release gates on live manufacturing software before bugs reach users.
 
-Open to **full-time, part-time, and freelance opportunities** (open to relocation across Indonesia or remote), as well as **open-source co-building**. [Send an email](mailto:luthfiabd.14@gmail.com?subject=Opportunity%20or%20Collaboration%20with%20Muhammad%20Luthfi%20Abdillah) or [message on WhatsApp](https://wa.me/62895640311157) with your role, timeline, or project scope.
+Open to **full-time, part-time, and freelance opportunities** (relocation and remote welcome), as well as **open-source co-building**. [Send an email](mailto:luthfiabd.14@gmail.com?subject=Opportunity%20or%20Collaboration%20with%20Muhammad%20Luthfi%20Abdillah) or [message on WhatsApp](https://wa.me/62895640311157) with your role, timeline, or project scope.
 
 <br/>
 
