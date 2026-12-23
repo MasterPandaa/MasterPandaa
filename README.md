@@ -16,9 +16,9 @@
 
 <br/>
 
-**AI Agent Engineer · Quality Assurance · Data & Full-Stack Developer.**
+**Full-Stack Developer · Quality Assurance · AI Agent Engineer.**
 
-I am **Muhammad Luthfi Abdillah** (`MasterPandaa`), based in **Sleman, Yogyakarta**. I build full-stack web apps, offline browser extensions, data pipelines, and multi-agent workflows, and I run E2E, REST API, and RBAC release gates on live manufacturing software before bugs reach users.
+I am **Muhammad Luthfi Abdillah** (`MasterPandaa`), based in **Sleman, Yogyakarta**. I build full-stack web apps, offline browser extensions, and multi-agent workflows (backed by applied data pipelines), run E2E, REST API, and RBAC release gates on live manufacturing software, and integrate AI into day-to-day coding, QA, and documentation workflows.
 
 Open to **full-time, part-time, and freelance opportunities** (relocation and remote welcome), as well as **open-source co-building**. [Send an email](mailto:luthfiabd.14@gmail.com?subject=Opportunity%20or%20Collaboration%20with%20Muhammad%20Luthfi%20Abdillah) or [message on WhatsApp](https://wa.me/62895640311157) with your role, timeline, or project scope.
 
@@ -87,7 +87,7 @@ Open to **full-time, part-time, and freelance opportunities** (relocation and re
 
 ## Work With Me
 
-- **Full-Time Roles (Relocation / Remote)**: AI Agent, QA Automation, Data, or Full-Stack engineering roles across Indonesia (open to relocation) or remote.
+- **Full-Time Roles (Relocation / Remote)**: Full-Stack, QA Automation, or AI Agent engineering roles across Indonesia (open to relocation) or remote.
 - **Part-Time &amp; Freelance Builds**: Scoped SaaS portals, internal dashboards, web apps, or Manifest V3 browser extensions handed over with clean repos and docs.
 - **QA &amp; Test Automation**: Manual and automated testing coverage with Playwright, Selenium, Postman, REST API checks, RBAC edge cases, and SonarQube/DeepSource analysis.
 - **AI Workflows &amp; OSS Co-Building**: Multi-agent n8n/MCP automation or joint open-source tools. Open an issue on any public repo above, or share your spec directly.

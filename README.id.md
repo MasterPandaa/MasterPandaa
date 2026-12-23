@@ -16,9 +16,9 @@
 
 <br/>
 
-**AI Agent Engineer · Quality Assurance · Data & Full-Stack Developer.**
+**Full-Stack Developer · Quality Assurance · AI Agent Engineer.**
 
-Saya **Muhammad Luthfi Abdillah** (`MasterPandaa`), berdomisili di **Sleman, Yogyakarta**. Sehari-hari saya membangun web app full-stack, ekstensi browser offline, pipeline data, dan workflow multi-agent, sekaligus menjalankan E2E, REST API, dan RBAC release gate pada software manufaktur di lingkungan produksi.
+Saya **Muhammad Luthfi Abdillah** (`MasterPandaa`), berdomisili di **Sleman, Yogyakarta**. Sehari-hari saya membangun web app full-stack, ekstensi browser offline, dan workflow multi-agent (didukung pipeline data terapan), menjalankan E2E, REST API, dan RBAC release gate pada software manufaktur di produksi, serta mengintegrasikan AI ke dalam workflow coding, pengujian, dan dokumentasi.
 
 Terbuka untuk **posisi full-time, part-time, maupun freelance project** (siap relokasi dan remote), serta **kolaborasi open-source**. [Kirim email](mailto:luthfiabd.14@gmail.com?subject=Peluang%20Kerja%20atau%20Kolaborasi%20dengan%20Muhammad%20Luthfi%20Abdillah) atau [chat via WhatsApp](https://wa.me/62895640311157) dengan detail posisi, timeline, atau scope proyek.
 
@@ -87,7 +87,7 @@ Terbuka untuk **posisi full-time, part-time, maupun freelance project** (siap re
 
 ## Peluang &amp; Kolaborasi
 
-- **Posisi Full-Time (Siap Relokasi / Remote)**: Peran AI Agent, QA Automation, Data, atau Full-Stack di seluruh Indonesia (siap relokasi) maupun remote.
+- **Posisi Full-Time (Siap Relokasi / Remote)**: Peran Full-Stack, QA Automation, atau AI Agent di seluruh Indonesia (siap relokasi) maupun remote.
 - **Part-Time &amp; Freelance Build**: Portal SaaS, dashboard internal, web app, atau ekstensi browser Manifest V3 dengan scope jelas, repo rapi, dan dokumentasi serah terima.
 - **QA &amp; Test Automation**: Pengujian manual maupun otomatis dengan Playwright, Selenium, Postman, verifikasi REST API, uji batas RBAC, serta cek SonarQube/DeepSource.
 - **Workflow AI &amp; Open-Source**: Otomasi multi-agent n8n/MCP atau kolaborasi proyek terbuka. Buka issue di repo publik di atas atau kirim spesifikasi langsung.
